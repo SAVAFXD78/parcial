@@ -1,0 +1,4 @@
+"101","12345678","Carlos","Sanchez","2023-10-28","true","CS101","Programacion Basica"
+"102","87654321","Ana","Martinez","2023-11-15","false","MA201","Calculo I"
+"103","11223344","Luis","Gomez","2023-09-05","true","PH103","Fisica General"
+"104","12345670","Juan","Perez","2023-10-30","true","CS101","Programacion Basica"
